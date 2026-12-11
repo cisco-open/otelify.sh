@@ -51,7 +51,7 @@ usage() {
 	echo "  OTELIFY_DIRECTORY: Set the directory where the OpenTelemetry files will be downloaded, e.g. /tmp. Default is ~/.otelify"
 	echo "  OTELIFY_STRICT: If set to true, otelify will not run the command if the language is not recognized. Default is false"
 	echo "  OTELIFY_DEBUG: If set to true, debug mode is enabled. Default is false"
-	echo "  OTELIFY_KEEP_DOWNLOADS: If set to true, downloads will be removed after the script finishes. Default is true"
+	echo "  OTELIFY_KEEP_DOWNLOADS: Keep downloaded files for reuse. Default is true; -r sets this to false"
 	echo ""
 	echo "  All environment variables that start with OTEL_ will be passed to the OpenTelemetry SDK Configuration."
 	echo "  OTEL_TRACES_EXPORTER, OTEL_METRICS_EXPORTER, OTEL_LOGS_EXPORTER are set to console by default."

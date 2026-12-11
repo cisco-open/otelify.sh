@@ -43,6 +43,12 @@ This will automatically download the
 [OpenTelemetry Java agent](https://opentelemetry.io/docs/languages/java/automatic/)
 and add it to the Java application via the `javaagent` parameter.
 
+Use this wrapper primarily for development and testing. On the first Java run,
+it downloads the latest agent release and caches the JAR in `~/.otelify`
+(or the directory set with `-f`). A fresh directory or a run after cleanup
+with `-r` can pick up a different major version. For production, install a
+specific agent release and pass that JAR to Java with `-javaagent`.
+
 Besides Java `otelify.sh` can also instrument .NET and Node.js applications for
 you.
 
